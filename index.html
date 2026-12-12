@@ -367,7 +367,7 @@ const OPT = {
   1: [["100conceptos_ai", "100 Conceptos IA"], ["tokenia", "TokenIA"], ["localia", "LocalIA"], ["conversor", "Conversor Markdown"], ["fabricamodelos", "Fábrica de Modelos"]],
   2: [["aulia", "AulIA"], ["libretia", "LibretIA"], ["traductor_word", "Traductor Word"], ["poliglotia", "PoliglotIA"]],
   3: [["mentoria", "MentorIA"], ["autoria", "AutorIA"], ["procedencia", "ProcedencIA"], ["humanitas", "Humanitas"], ["prismia", "PRISMIA"]],
-  4: [["procesia", "ProcesIA"], ["forja_ai", "ForjaIA"], ["generadorhtml", "Presentaciones HTML"]]
+  4: [["procesia", "ProcesIA"], ["tormenta_ideas", "Tormenta de Ideas"], ["esquemia", "EsquemIA"], ["generadorhtml", "Presentaciones HTML"], ["posteria", "PosterIA"], ["cofundadoria", "CofundadorIA"]]
 };
 document.getElementById('nOpt').textContent = Object.values(OPT).flat().length;   // el recuento sale de la lista, no se escribe a mano
 /* COMPLEMENTARIAS DEL CATÁLOGO (solo en la franja de fases) */
@@ -379,7 +379,7 @@ const PHASES = [
   ["convocatoria", "evaluador_oral", "segundo_cerebro"],
   ["doctoralia", "humanitas", "prismia"],
   ["cuadernia", "narrativia", "manuscriptor", "mentoria", "autoria"],
-  ["refinia", "revistafit", "procedencia", "rutinia", "procesia", "forja_ai", "generadorhtml"]
+  ["refinia", "revistafit", "procedencia", "rutinia", "procesia", "tormenta_ideas", "esquemia", "generadorhtml", "posteria", "cofundadoria"]
 ];
 const SES_COLOR = { 1:"--text", 2:"--s2", 3:"--s3", 4:"--s4" };
 const LANGS = ["es","en","pt"];
@@ -572,7 +572,10 @@ const R = {
    "prismia": "Revisión sistemática con dos revisores de IA y un árbitro",
    "rutinia": "Convierte una rutina de tu grado en una app probada",
    "procesia": "La versión para procesos de oficina",
-   "forja_ai": "Tu propia app docente de un solo fichero",
+   "tormenta_ideas": "Ideas para tu proyecto con varios agentes de IA, exportables a Word",
+   "esquemia": "Esquemas y figuras conceptuales editables y comprobadas",
+   "posteria": "Del trabajo al póster de congreso o de jornada",
+   "cofundadoria": "Debate una spin-off con un equipo fundador simulado que siembra errores",
    "generadorhtml": "Presentaciones web a partir de un tema o un texto",
    "tutoria": "Tutor socrático sobre la lección del profesor",
    "nanoclase": "De un documento a una clase de tres minutos",
@@ -831,7 +834,10 @@ const R = {
    "prismia": "Systematic review with two AI reviewers and an arbiter",
    "rutinia": "Turn a routine from your degree into a tested app",
    "procesia": "The version for office processes",
-   "forja_ai": "Your own single-file teaching app",
+   "tormenta_ideas": "Ideas for your project from several AI agents, exportable to Word",
+   "esquemia": "Editable, checked concept diagrams and figures",
+   "posteria": "From your paper to a conference poster",
+   "cofundadoria": "Discuss a spin-off with a simulated founding team that plants errors",
    "generadorhtml": "Web presentations from a topic or a text",
    "tutoria": "Socratic tutor on the lecturer's own lesson",
    "nanoclase": "From a document to a three-minute class",
@@ -1090,7 +1096,10 @@ const R = {
    "prismia": "Revisão sistemática com dois revisores de IA e um árbitro",
    "rutinia": "Transforma uma rotina do teu curso numa app testada",
    "procesia": "A versão para processos de escritório",
-   "forja_ai": "A tua própria app docente de um só ficheiro",
+   "tormenta_ideas": "Ideias para o teu projeto com vários agentes de IA, exportáveis para Word",
+   "esquemia": "Esquemas e figuras conceptuais editáveis e verificadas",
+   "posteria": "Do trabalho ao póster de congresso",
+   "cofundadoria": "Debate uma spin-off com uma equipa fundadora simulada que semeia erros",
    "generadorhtml": "Apresentações web a partir de um tema ou de um texto",
    "tutoria": "Tutor socrático sobre a lição do professor",
    "nanoclase": "De um documento a uma aula de três minutos",
