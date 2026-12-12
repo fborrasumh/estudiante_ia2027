@@ -338,7 +338,7 @@ table.dt td:first-child { font-weight: 600; }
 const LINKS = {
   slides: { 1: "", 2: "", 3: "", 4: "" },   // presentaciones de las sesiones
   cuentas: "",   // preparación de cuentas (clave de IA, GitHub y Zenodo): sesión 1
-  encargos: "",  // ideas de problemas por grado para RutinIA: sesión 4
+  encargos: "",  // ideas de problemas por grado para ColmenIA: sesión 4
   form: "",      // formulario de alta en la galería: sesión 4
   galeria: "",   // galería de enjambres del estudiantado (si está vacío, abre el catálogo)
   grabaciones: { 1: "", 2: "", 3: "", 4: "" }
@@ -360,7 +360,7 @@ const APPS = [
   {id:"manuscriptor", name:"Manuscriptor", ses:3, icon:"ti-writing"},
   {id:"refinia", name:"RefinIA", ses:3, icon:"ti-zoom-check"},
   {id:"revistafit", name:"RevistaFit", ses:3, icon:"ti-target-arrow"},
-  {id:"rutinia", name:"RutinIA", ses:4, icon:"ti-robot"}
+  {id:"colmenia", name:"ColmenIA", ses:4, icon:"ti-hexagons"}
 ];
 /* APPS OPCIONALES POR SESIÓN */
 const OPT = {
@@ -380,7 +380,7 @@ const PHASES = [
   ["doctoralia", "humanitas", "prismia"],
   ["cuadernia", "narrativia", "manuscriptor", "mentoria", "autoria"],
   ["refinia", "revistafit", "procedencia"],
-  ["rutinia", "tormenta_ideas", "concilia", "panelia", "cofundadoria", "swarmloop", "coscientia"]
+  ["colmenia", "tormenta_ideas", "concilia", "panelia", "cofundadoria", "swarmloop", "coscientia"]
 ];
 const SES_COLOR = { 1:"--text", 2:"--s2", 3:"--s3", 4:"--s4" };
 const LANGS = ["es","en","pt"];
@@ -473,8 +473,8 @@ const R = {
    },
    {
     "t": "Enjambres de agentes para problemas reales",
-    "a": "RutinIA · GitHub Pages · Zenodo",
-    "d": "Un problema real rara vez lo resuelve una sola respuesta: hace falta quien proponga, quien critique, quien compruebe y quien decida. Cada estudiante elige un problema de su grado o de su entorno, diseña con RutinIA el enjambre de agentes que lo aborda, lo prueba con casos difíciles y lo publica en GitHub Pages con un DOI de Zenodo.",
+    "a": "ColmenIA · GitHub Pages · Zenodo",
+    "d": "Un problema real rara vez lo resuelve una sola respuesta: hace falta quien proponga, quien critique, quien compruebe y quien decida. Cada estudiante elige un problema de su grado o de su entorno, diseña con ColmenIA el enjambre de agentes que lo aborda, lo prueba con casos difíciles y lo publica en GitHub Pages con un DOI de Zenodo.",
     "o": "Tu enjambre de agentes publicado, probado y citable, con tu nombre y un DOI para el currículum."
    }
   ],
@@ -572,7 +572,7 @@ const R = {
    "procedencia": "Registro sellado del uso de IA y borrador de la declaración",
    "humanitas": "Estado del arte con citas verificadas para Humanidades, Sociales y Derecho",
    "prismia": "Revisión sistemática con dos revisores de IA y un árbitro",
-   "rutinia": "Monta un enjambre de agentes para un problema real de tu grado",
+   "colmenia": "Monta un enjambre de agentes para un problema real de tu grado",
    "concilia": "Una mesa de voces que discrepan delibera tu decisión y nombra el punto ciego",
    "panelia": "Prueba tu idea con una población sintética antes de preguntar a personas reales",
    "swarmloop": "Un enjambre de agentes mejora tu trabajo vuelta tras vuelta",
@@ -636,7 +636,7 @@ const R = {
     "what": "Ensaya una exposición oral o la defensa de tu trabajo y recibe una valoración estructurada con una rúbrica.",
     "chk": "Cada ensayo se valora con los mismos criterios, para que puedas comparar tu progreso; orienta, pero no pone la nota."
    },
-   "rutinia": {
+   "colmenia": {
     "what": "Plantea un problema real de tu grado o de tu entorno (organizar las prácticas de un grupo, mejorar un servicio del campus, preparar un proyecto con una asociación) y diseña el enjambre que lo resuelve: qué agentes hacen falta, qué papel tiene cada uno (proponer, criticar, comprobar, decidir) y cómo se pasan el trabajo. Lo pruebas con casos difíciles y lo publicas como app de un solo fichero.",
     "chk": "Siempre hay un agente que busca fallos y el código comprueba cada cifra y cada cita que el enjambre da por buena; la decisión final es tuya. Es para resolver problemas reales, nunca para hacer una entrega evaluable."
    }
@@ -736,8 +736,8 @@ const R = {
    },
    {
     "t": "Agent swarms for real problems",
-    "a": "RutinIA · GitHub Pages · Zenodo",
-    "d": "A real problem is rarely solved by a single answer: it takes someone to propose, someone to critique, someone to check and someone to decide. Each student picks a problem from their degree or their surroundings, designs with RutinIA the agent swarm that tackles it, tests it with hard cases and publishes it on GitHub Pages with a Zenodo DOI.",
+    "a": "ColmenIA · GitHub Pages · Zenodo",
+    "d": "A real problem is rarely solved by a single answer: it takes someone to propose, someone to critique, someone to check and someone to decide. Each student picks a problem from their degree or their surroundings, designs with ColmenIA the agent swarm that tackles it, tests it with hard cases and publishes it on GitHub Pages with a Zenodo DOI.",
     "o": "Your agent swarm, published, tested and citable, with your name and a DOI for your CV."
    }
   ],
@@ -835,7 +835,7 @@ const R = {
    "procedencia": "Sealed record of AI use and a draft declaration",
    "humanitas": "State of the art with verified citations for Humanities, Social Sciences and Law",
    "prismia": "Systematic review with two AI reviewers and an arbiter",
-   "rutinia": "Build an agent swarm for a real problem in your degree",
+   "colmenia": "Build an agent swarm for a real problem in your degree",
    "concilia": "A panel of clashing voices deliberates your decision and names the blind spot",
    "panelia": "Test your idea on a synthetic population before asking real people",
    "swarmloop": "An agent swarm improves your work round after round",
@@ -899,7 +899,7 @@ const R = {
     "what": "Rehearse an oral presentation or the defence of your thesis and get a structured assessment with a rubric.",
     "chk": "Every rehearsal is assessed against the same criteria, so you can compare your progress; it guides you, but it does not grade you."
    },
-   "rutinia": {
+   "colmenia": {
     "what": "Pose a real problem from your degree or your surroundings (organising a group's placements, improving a campus service, preparing a project with an association) and design the swarm that solves it: which agents are needed, what role each one plays (propose, critique, check, decide) and how they hand work to each other. You test it with hard cases and publish it as a single-file app.",
     "chk": "There is always an agent looking for flaws, and the code checks every figure and citation the swarm accepts; the final decision is yours. It is for solving real problems, never for doing a graded assignment."
    }
@@ -999,8 +999,8 @@ const R = {
    },
    {
     "t": "Enxames de agentes para problemas reais",
-    "a": "RutinIA · GitHub Pages · Zenodo",
-    "d": "Um problema real raramente se resolve com uma só resposta: é preciso quem proponha, quem critique, quem verifique e quem decida. Cada estudante escolhe um problema do seu curso ou do seu meio, desenha com o RutinIA o enxame de agentes que o aborda, testa-o com casos difíceis e publica-o no GitHub Pages com um DOI do Zenodo.",
+    "a": "ColmenIA · GitHub Pages · Zenodo",
+    "d": "Um problema real raramente se resolve com uma só resposta: é preciso quem proponha, quem critique, quem verifique e quem decida. Cada estudante escolhe um problema do seu curso ou do seu meio, desenha com o ColmenIA o enxame de agentes que o aborda, testa-o com casos difíceis e publica-o no GitHub Pages com um DOI do Zenodo.",
     "o": "O teu enxame de agentes publicado, testado e citável, com o teu nome e um DOI para o currículo."
    }
   ],
@@ -1098,7 +1098,7 @@ const R = {
    "procedencia": "Registo selado do uso de IA e rascunho da declaração",
    "humanitas": "Estado da arte com citações verificadas para Humanidades, Sociais e Direito",
    "prismia": "Revisão sistemática com dois revisores de IA e um árbitro",
-   "rutinia": "Monta um enxame de agentes para um problema real do teu curso",
+   "colmenia": "Monta um enxame de agentes para um problema real do teu curso",
    "concilia": "Uma mesa de vozes que discordam delibera a tua decisão e nomeia o ponto cego",
    "panelia": "Testa a tua ideia com uma população sintética antes de perguntar a pessoas reais",
    "swarmloop": "Um enxame de agentes melhora o teu trabalho volta após volta",
@@ -1162,7 +1162,7 @@ const R = {
     "what": "Ensaia uma apresentação oral ou a defesa do teu trabalho e recebe uma avaliação estruturada com uma rubrica.",
     "chk": "Cada ensaio é avaliado com os mesmos critérios, para poderes comparar o teu progresso; orienta, mas não dá a nota."
    },
-   "rutinia": {
+   "colmenia": {
     "what": "Propõe um problema real do teu curso ou do teu meio (organizar os estágios de um grupo, melhorar um serviço do campus, preparar um projeto com uma associação) e desenha o enxame que o resolve: que agentes são precisos, que papel tem cada um (propor, criticar, verificar, decidir) e como passam o trabalho entre si. Testas com casos difíceis e publicas como app de um só ficheiro.",
     "chk": "Há sempre um agente que procura falhas e o código verifica cada número e cada citação que o enxame dá por boa; a decisão final é tua. É para resolver problemas reais, nunca para fazer um trabalho avaliado."
    }
