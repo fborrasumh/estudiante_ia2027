@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Estudiante IA 2027 · Aprender, investigar y crear con IA</title>
-<meta name="description" content="Curso «Estudiante IA 2027»: catorce apps de IA para aprender, investigar y crear en cuatro sesiones, opcionales para ampliar y tu propio automatizador publicado con DOI.">
+<meta name="description" content="Curso «Estudiante IA 2027»: catorce apps de IA para aprender, investigar y crear en cuatro sesiones, opcionales para ampliar y tu propio enjambre de agentes publicado con DOI.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -338,9 +338,9 @@ table.dt td:first-child { font-weight: 600; }
 const LINKS = {
   slides: { 1: "", 2: "", 3: "", 4: "" },   // presentaciones de las sesiones
   cuentas: "",   // preparación de cuentas (clave de IA, GitHub y Zenodo): sesión 1
-  encargos: "",  // ideas de rutinas por grado para RutinIA: sesión 4
+  encargos: "",  // ideas de problemas por grado para RutinIA: sesión 4
   form: "",      // formulario de alta en la galería: sesión 4
-  galeria: "",   // galería de automatizadores del estudiantado (si está vacío, abre el catálogo)
+  galeria: "",   // galería de enjambres del estudiantado (si está vacío, abre el catálogo)
   grabaciones: { 1: "", 2: "", 3: "", 4: "" }
 };
 const CATALOGO = "https://fborrasumh.github.io/ia/";
@@ -379,7 +379,8 @@ const PHASES = [
   ["convocatoria", "evaluador_oral", "segundo_cerebro"],
   ["doctoralia", "humanitas", "prismia"],
   ["cuadernia", "narrativia", "manuscriptor", "mentoria", "autoria"],
-  ["refinia", "revistafit", "procedencia", "rutinia", "tormenta_ideas", "concilia", "panelia", "cofundadoria", "swarmloop", "coscientia"]
+  ["refinia", "revistafit", "procedencia"],
+  ["rutinia", "tormenta_ideas", "concilia", "panelia", "cofundadoria", "swarmloop", "coscientia"]
 ];
 const SES_COLOR = { 1:"--text", 2:"--s2", 3:"--s3", 4:"--s4" };
 const LANGS = ["es","en","pt"];
@@ -388,7 +389,7 @@ const R = {
   "title": "Estudiante IA 2027 · Aprender, investigar y crear con IA",
   "eyebrow": "Curso para estudiantes universitarios",
   "h1": "Estudiante <span>IA</span>",
-  "sub": "Aprender con IA, no a pesar de ella: tu propia IA, un sistema para estudiar mejor, investigación con fuentes verificadas y, al final del curso, una herramienta tuya publicada y citable.",
+  "sub": "Aprender con IA, no a pesar de ella: tu propia IA, un sistema para estudiar mejor, investigación con fuentes verificadas y, al final del curso, un enjambre de agentes tuyo que resuelve un problema real, publicado y citable.",
   "meta": [
    "10 horas · 4 sesiones de 2,5 h",
    "Cualquier grado",
@@ -399,13 +400,13 @@ const R = {
   "stOpt": "opcionales",
   "stSes": "sesiones",
   "stHours": "de formación",
-  "stDoi": "automatizador propio con DOI",
+  "stDoi": "enjambre propio con DOI",
   "navPhases": "Fases",
   "navCourse": "Programa",
   "navGal": "Galería",
   "introH": "Sobre el curso",
   "intro": [
-   "Curso para estudiantes de <b>cualquier grado</b>, adaptable a cualquier universidad. Casi todo el estudiantado usa ya la IA, pero muy pocos han aprendido a usarla para <b>aprender</b>: la misma IA que te da la respuesta puede hacer que aprendas menos sin que te des cuenta. Este curso recorre el camino completo: tener tu propia IA, estudiar mejor con ella, investigar con fuentes verificadas y crear una herramienta propia.",
+   "Curso para estudiantes de <b>cualquier grado</b>, adaptable a cualquier universidad. Casi todo el estudiantado usa ya la IA, pero muy pocos han aprendido a usarla para <b>aprender</b>: la misma IA que te da la respuesta puede hacer que aprendas menos sin que te des cuenta. Este curso recorre el camino completo: tener tu propia IA, estudiar mejor con ella, investigar con fuentes verificadas y resolver problemas reales con un enjambre de agentes.",
    "No hace falta saber programar. Todas las aplicaciones funcionan en el navegador con tu propia clave de OpenAI, Google Gemini o Anthropic Claude, que dejaremos lista en la primera sesión, y varias funcionan sin clave."
   ],
   "objH": "Objetivos del curso",
@@ -423,12 +424,12 @@ const R = {
     "Hacer un trabajo de investigación o el TFG con fuentes verificadas, datos analizados y un texto que escribes tú, con el uso de IA declarado."
    ],
    [
-    "Crear y producir",
-    "Convertir una rutina repetitiva de tu grado en una app propia, probarla y publicarla con un DOI para tu currículum."
+    "Resolver en enjambre",
+    "Pensar un problema real como un equipo de agentes que proponen, critican y comprueban, montar ese enjambre, probarlo y publicarlo con un DOI para tu currículum."
    ]
   ],
   "phasesH": "Las apps en cada fase del trabajo del estudiante",
-  "phasesLead": "Las catorce apps del curso, las opcionales y otras complementarias del catálogo, ordenadas por la fase en que se usan: de tener tu IA a crear tu propia herramienta.",
+  "phasesLead": "Las catorce apps del curso, las opcionales y otras complementarias del catálogo, ordenadas por la fase en que se usan: de tener tu IA a resolver problemas en enjambre.",
   "phasesNote": "Las opcionales amplían cada sesión si te sobra tiempo o quieres seguir por tu cuenta; las complementarias no se trabajan en el curso. Revisa en cada una qué proveedor de IA admite.",
   "legOpt": "Opcional",
   "tagOpt": "opc.",
@@ -439,7 +440,8 @@ const R = {
    "Prepararte y exponer",
    "Buscar y leer",
    "Analizar y escribir",
-   "Revisar, publicar y automatizar"
+   "Revisar y publicar",
+   "Resolver en enjambre"
   ],
   "appsH": "Las catorce apps",
   "appsLead": "Cada app funciona en el navegador, sin instalación ni servidor, con OpenAI, Google Gemini o Anthropic Claude. La IA propone y el código comprueba. Bajo cada sesión, las apps opcionales para ampliar.",
@@ -470,20 +472,20 @@ const R = {
     "o": "Estado del arte con citas verificadas, cuaderno de análisis ejecutado, sección de Resultados auditada y un manuscrito revisado, con el uso de IA declarado."
    },
    {
-    "t": "IA para crear y producir",
+    "t": "Enjambres de agentes para problemas reales",
     "a": "RutinIA · GitHub Pages · Zenodo",
-    "d": "Cada estudiante elige una rutina repetitiva de su grado, la convierte en una app con RutinIA (con reglas y pruebas que revisa él), la prueba con casos trampa y la publica en GitHub Pages con un DOI de Zenodo.",
-    "o": "Tu automatizador publicado, probado y citable, con tu nombre y un DOI para el currículum."
+    "d": "Un problema real rara vez lo resuelve una sola respuesta: hace falta quien proponga, quien critique, quien compruebe y quien decida. Cada estudiante elige un problema de su grado o de su entorno, diseña con RutinIA el enjambre de agentes que lo aborda, lo prueba con casos difíciles y lo publica en GitHub Pages con un DOI de Zenodo.",
+    "o": "Tu enjambre de agentes publicado, probado y citable, con tu nombre y un DOI para el currículum."
    }
   ],
   "lnk": {
    "slides1": "Tu primera IA: API Keys y modelos",
    "cuentas": "Preparación de cuentas (clave de IA, GitHub y Zenodo)",
    "catalogo": "Herramientas IA para la academia",
-   "cuentas4": "Ideas de rutinas por grado",
-   "form": "Envía tu automatizador a la galería"
+   "cuentas4": "Ideas de problemas por grado",
+   "form": "Envía tu enjambre a la galería"
   },
-  "galH": "Galería de automatizadores del estudiantado",
+  "galH": "Galería de enjambres del estudiantado",
   "galP": "Las apps que cree cada estudiante en la sesión 4 se publican en su propio GitHub Pages y se reúnen en una galería común.",
   "galBtn": "Ver la galería",
   "recH": "Grabaciones de las sesiones",
@@ -533,7 +535,7 @@ const R = {
    "Declara siempre el uso de IA en tus trabajos, con el nivel y las herramientas que usaste.",
    "La IA no escribe tus entregas: te pregunta, te da pistas y comprueba; el texto y las decisiones son tuyos.",
    "Ninguna referencia entra sin verificar: las apps marcan las que no encuentran.",
-   "Los automatizadores son para tareas propias y repetitivas, nunca para hacer por ti una entrega evaluable."
+   "Los enjambres son para resolver problemas reales, nunca para hacer por ti una entrega evaluable; la decisión final siempre es tuya."
   ],
   "footDev": "Desarrollo:",
   "footLic": "Licencia MIT",
@@ -570,7 +572,7 @@ const R = {
    "procedencia": "Registro sellado del uso de IA y borrador de la declaración",
    "humanitas": "Estado del arte con citas verificadas para Humanidades, Sociales y Derecho",
    "prismia": "Revisión sistemática con dos revisores de IA y un árbitro",
-   "rutinia": "Convierte una rutina de tu grado en una app probada",
+   "rutinia": "Monta un enjambre de agentes para un problema real de tu grado",
    "concilia": "Una mesa de voces que discrepan delibera tu decisión y nombra el punto ciego",
    "panelia": "Prueba tu idea con una población sintética antes de preguntar a personas reales",
    "swarmloop": "Un enjambre de agentes mejora tu trabajo vuelta tras vuelta",
@@ -635,8 +637,8 @@ const R = {
     "chk": "Cada ensayo se valora con los mismos criterios, para que puedas comparar tu progreso; orienta, pero no pone la nota."
    },
    "rutinia": {
-    "what": "Describe una rutina que repites en tu grado (calcular plazos, conciliar un extracto, convertir las tablas de un ensayo, dar formato a la bibliografía) y pega unas filas de ejemplo: la IA propone reglas y casos de prueba, que revisas tú, y escribe una app de un solo fichero.",
-    "chk": "El código prueba la app con cada caso antes de entregártela, y la app final funciona sin IA ni internet. Es para tareas propias y repetitivas, nunca para hacer una entrega evaluable."
+    "what": "Plantea un problema real de tu grado o de tu entorno (organizar las prácticas de un grupo, mejorar un servicio del campus, preparar un proyecto con una asociación) y diseña el enjambre que lo resuelve: qué agentes hacen falta, qué papel tiene cada uno (proponer, criticar, comprobar, decidir) y cómo se pasan el trabajo. Lo pruebas con casos difíciles y lo publicas como app de un solo fichero.",
+    "chk": "Siempre hay un agente que busca fallos y el código comprueba cada cifra y cada cita que el enjambre da por buena; la decisión final es tuya. Es para resolver problemas reales, nunca para hacer una entrega evaluable."
    }
   },
   "dates": [
@@ -650,7 +652,7 @@ const R = {
   "title": "Student AI 2027 · Learning, researching and creating with AI",
   "eyebrow": "Course for university students",
   "h1": "Student <span>AI</span>",
-  "sub": "Learning with AI, not in spite of it: your own AI, a system to study better, research with verified sources and, by the end of the course, a tool of your own, published and citable.",
+  "sub": "Learning with AI, not in spite of it: your own AI, a system to study better, research with verified sources and, by the end of the course, an agent swarm of your own that solves a real problem, published and citable.",
   "meta": [
    "10 hours · 4 sessions of 2.5 h",
    "Any degree",
@@ -661,13 +663,13 @@ const R = {
   "stOpt": "optional",
   "stSes": "sessions",
   "stHours": "of training",
-  "stDoi": "own automator with a DOI",
+  "stDoi": "own agent swarm with a DOI",
   "navPhases": "Phases",
   "navCourse": "Programme",
   "navGal": "Gallery",
   "introH": "About the course",
   "intro": [
-   "A course for students of <b>any degree</b>, adaptable to any university. Almost every student already uses AI, but very few have learnt to use it to <b>learn</b>: the same AI that hands you the answer can make you learn less without you noticing. This course covers the whole path: having your own AI, studying better with it, researching with verified sources and creating a tool of your own.",
+   "A course for students of <b>any degree</b>, adaptable to any university. Almost every student already uses AI, but very few have learnt to use it to <b>learn</b>: the same AI that hands you the answer can make you learn less without you noticing. This course covers the whole path: having your own AI, studying better with it, researching with verified sources and solving real problems with an agent swarm.",
    "No programming is needed. All the apps run in the browser with your own OpenAI, Google Gemini or Anthropic Claude key, which we will set up in the first session, and several work without a key."
   ],
   "objH": "Course objectives",
@@ -685,12 +687,12 @@ const R = {
     "Carry out a research project or your thesis with verified sources, analysed data and a text you write yourself, with AI use declared."
    ],
    [
-    "Creating and producing",
-    "Turn a repetitive routine from your degree into your own app, test it and publish it with a DOI for your CV."
+    "Solving as a swarm",
+    "Think of a real problem as a team of agents that propose, critique and check, build that swarm, test it and publish it with a DOI for your CV."
    ]
   ],
   "phasesH": "The apps at each stage of a student's work",
-  "phasesLead": "The fourteen course apps, the optional ones and other complementary apps from the catalogue, ordered by the stage in which they are used: from having your AI to creating your own tool.",
+  "phasesLead": "The fourteen course apps, the optional ones and other complementary apps from the catalogue, ordered by the stage in which they are used: from having your AI to solving problems as a swarm.",
   "phasesNote": "Optional apps extend each session if you have time left or want to continue on your own; complementary apps are not covered in the course. Check which AI provider each one supports.",
   "legOpt": "Optional",
   "tagOpt": "opt.",
@@ -701,7 +703,8 @@ const R = {
    "Prepare and present",
    "Search and read",
    "Analyse and write",
-   "Review, publish and automate"
+   "Review and publish",
+   "Solve as a swarm"
   ],
   "appsH": "The fourteen apps",
   "appsLead": "Each app runs in the browser, with no installation or server, with OpenAI, Google Gemini or Anthropic Claude. The AI proposes and the code checks. Under each session, optional apps to go further.",
@@ -732,20 +735,20 @@ const R = {
     "o": "State of the art with verified citations, executed analysis notebook, audited Results section and a reviewed manuscript, with AI use declared."
    },
    {
-    "t": "AI to create and produce",
+    "t": "Agent swarms for real problems",
     "a": "RutinIA · GitHub Pages · Zenodo",
-    "d": "Each student picks a repetitive routine from their degree, turns it into an app with RutinIA (with rules and tests they review themselves), tests it with tricky cases and publishes it on GitHub Pages with a Zenodo DOI.",
-    "o": "Your automator, published, tested and citable, with your name and a DOI for your CV."
+    "d": "A real problem is rarely solved by a single answer: it takes someone to propose, someone to critique, someone to check and someone to decide. Each student picks a problem from their degree or their surroundings, designs with RutinIA the agent swarm that tackles it, tests it with hard cases and publishes it on GitHub Pages with a Zenodo DOI.",
+    "o": "Your agent swarm, published, tested and citable, with your name and a DOI for your CV."
    }
   ],
   "lnk": {
    "slides1": "Your first AI: API keys and models",
    "cuentas": "Account setup (AI key, GitHub and Zenodo)",
    "catalogo": "AI tools for academia",
-   "cuentas4": "Routine ideas by degree",
-   "form": "Submit your automator to the gallery"
+   "cuentas4": "Problem ideas by degree",
+   "form": "Submit your swarm to the gallery"
   },
-  "galH": "Student automator gallery",
+  "galH": "Student swarm gallery",
   "galP": "The apps each student creates in session 4 are published on their own GitHub Pages and gathered in a shared gallery.",
   "galBtn": "View the gallery",
   "recH": "Session recordings",
@@ -795,7 +798,7 @@ const R = {
    "Always declare AI use in your assignments, with the level and tools you used.",
    "The AI does not write your submissions: it asks, gives hints and checks; the text and the decisions are yours.",
    "No reference goes in unverified: the apps flag those they cannot find.",
-   "Automators are for your own repetitive tasks, never for doing a graded assignment for you."
+   "Swarms are for solving real problems, never for doing a graded assignment for you; the final decision is always yours."
   ],
   "footDev": "Development:",
   "footLic": "MIT licence",
@@ -832,7 +835,7 @@ const R = {
    "procedencia": "Sealed record of AI use and a draft declaration",
    "humanitas": "State of the art with verified citations for Humanities, Social Sciences and Law",
    "prismia": "Systematic review with two AI reviewers and an arbiter",
-   "rutinia": "Turn a routine from your degree into a tested app",
+   "rutinia": "Build an agent swarm for a real problem in your degree",
    "concilia": "A panel of clashing voices deliberates your decision and names the blind spot",
    "panelia": "Test your idea on a synthetic population before asking real people",
    "swarmloop": "An agent swarm improves your work round after round",
@@ -897,8 +900,8 @@ const R = {
     "chk": "Every rehearsal is assessed against the same criteria, so you can compare your progress; it guides you, but it does not grade you."
    },
    "rutinia": {
-    "what": "Describe a routine you repeat in your degree (computing deadlines, reconciling a statement, converting lab tables, formatting a bibliography) and paste a few sample rows: the AI proposes rules and test cases, which you review, and writes a single-file app.",
-    "chk": "The code tests the app against each case before handing it to you, and the final app runs without AI or internet. It is for your own repetitive tasks, never for doing a graded assignment."
+    "what": "Pose a real problem from your degree or your surroundings (organising a group's placements, improving a campus service, preparing a project with an association) and design the swarm that solves it: which agents are needed, what role each one plays (propose, critique, check, decide) and how they hand work to each other. You test it with hard cases and publish it as a single-file app.",
+    "chk": "There is always an agent looking for flaws, and the code checks every figure and citation the swarm accepts; the final decision is yours. It is for solving real problems, never for doing a graded assignment."
    }
   },
   "dates": [
@@ -912,7 +915,7 @@ const R = {
   "title": "Estudante IA 2027 · Aprender, investigar e criar com IA",
   "eyebrow": "Curso para estudantes universitários",
   "h1": "Estudante <span>IA</span>",
-  "sub": "Aprender com IA, não apesar dela: a tua própria IA, um sistema para estudar melhor, investigação com fontes verificadas e, no fim do curso, uma ferramenta tua publicada e citável.",
+  "sub": "Aprender com IA, não apesar dela: a tua própria IA, um sistema para estudar melhor, investigação com fontes verificadas e, no fim do curso, um enxame de agentes teu que resolve um problema real, publicado e citável.",
   "meta": [
    "10 horas · 4 sessões de 2,5 h",
    "Qualquer curso",
@@ -923,13 +926,13 @@ const R = {
   "stOpt": "opcionais",
   "stSes": "sessões",
   "stHours": "de formação",
-  "stDoi": "automatizador próprio com DOI",
+  "stDoi": "enxame próprio com DOI",
   "navPhases": "Fases",
   "navCourse": "Programa",
   "navGal": "Galeria",
   "introH": "Sobre o curso",
   "intro": [
-   "Curso para estudantes de <b>qualquer curso</b>, adaptável a qualquer universidade. Quase todos os estudantes já usam IA, mas muito poucos aprenderam a usá-la para <b>aprender</b>: a mesma IA que te dá a resposta pode fazer com que aprendas menos sem dares por isso. Este curso percorre o caminho completo: ter a tua própria IA, estudar melhor com ela, investigar com fontes verificadas e criar uma ferramenta própria.",
+   "Curso para estudantes de <b>qualquer curso</b>, adaptável a qualquer universidade. Quase todos os estudantes já usam IA, mas muito poucos aprenderam a usá-la para <b>aprender</b>: a mesma IA que te dá a resposta pode fazer com que aprendas menos sem dares por isso. Este curso percorre o caminho completo: ter a tua própria IA, estudar melhor com ela, investigar com fontes verificadas e resolver problemas reais com um enxame de agentes.",
    "Não é preciso saber programar. Todas as aplicações funcionam no navegador com a tua própria chave da OpenAI, Google Gemini ou Anthropic Claude, que deixaremos pronta na primeira sessão, e várias funcionam sem chave."
   ],
   "objH": "Objetivos do curso",
@@ -947,12 +950,12 @@ const R = {
     "Fazer um trabalho de investigação ou o TCC com fontes verificadas, dados analisados e um texto escrito por ti, com o uso de IA declarado."
    ],
    [
-    "Criar e produzir",
-    "Transformar uma rotina repetitiva do teu curso numa app própria, testá-la e publicá-la com um DOI para o teu currículo."
+    "Resolver em enxame",
+    "Pensar um problema real como uma equipa de agentes que propõem, criticam e verificam, montar esse enxame, testá-lo e publicá-lo com um DOI para o teu currículo."
    ]
   ],
   "phasesH": "As apps em cada fase do trabalho do estudante",
-  "phasesLead": "As catorze apps do curso, as opcionais e outras complementares do catálogo, ordenadas pela fase em que se usam: de ter a tua IA a criar a tua própria ferramenta.",
+  "phasesLead": "As catorze apps do curso, as opcionais e outras complementares do catálogo, ordenadas pela fase em que se usam: de ter a tua IA a resolver problemas em enxame.",
   "phasesNote": "As opcionais ampliam cada sessão se te sobrar tempo ou quiseres continuar por tua conta; as complementares não se trabalham no curso. Verifica em cada uma que fornecedor de IA admite.",
   "legOpt": "Opcional",
   "tagOpt": "opc.",
@@ -963,7 +966,8 @@ const R = {
    "Preparar-te e apresentar",
    "Pesquisar e ler",
    "Analisar e escrever",
-   "Rever, publicar e automatizar"
+   "Rever e publicar",
+   "Resolver em enxame"
   ],
   "appsH": "As catorze apps",
   "appsLead": "Cada app funciona no navegador, sem instalação nem servidor, com OpenAI, Google Gemini ou Anthropic Claude. A IA propõe e o código verifica. Em cada sessão, apps opcionais para ir mais longe.",
@@ -994,20 +998,20 @@ const R = {
     "o": "Estado da arte com citações verificadas, caderno de análise executado, secção de Resultados auditada e um manuscrito revisto, com o uso de IA declarado."
    },
    {
-    "t": "IA para criar e produzir",
+    "t": "Enxames de agentes para problemas reais",
     "a": "RutinIA · GitHub Pages · Zenodo",
-    "d": "Cada estudante escolhe uma rotina repetitiva do seu curso, transforma-a numa app com o RutinIA (com regras e testes que ele próprio revê), testa-a com casos difíceis e publica-a no GitHub Pages com um DOI do Zenodo.",
-    "o": "O teu automatizador publicado, testado e citável, com o teu nome e um DOI para o currículo."
+    "d": "Um problema real raramente se resolve com uma só resposta: é preciso quem proponha, quem critique, quem verifique e quem decida. Cada estudante escolhe um problema do seu curso ou do seu meio, desenha com o RutinIA o enxame de agentes que o aborda, testa-o com casos difíceis e publica-o no GitHub Pages com um DOI do Zenodo.",
+    "o": "O teu enxame de agentes publicado, testado e citável, com o teu nome e um DOI para o currículo."
    }
   ],
   "lnk": {
    "slides1": "A tua primeira IA: chaves de API e modelos",
    "cuentas": "Preparação de contas (chave de IA, GitHub e Zenodo)",
    "catalogo": "Ferramentas de IA para a academia",
-   "cuentas4": "Ideias de rotinas por curso",
-   "form": "Envia o teu automatizador para a galeria"
+   "cuentas4": "Ideias de problemas por curso",
+   "form": "Envia o teu enxame para a galeria"
   },
-  "galH": "Galeria de automatizadores dos estudantes",
+  "galH": "Galeria de enxames dos estudantes",
   "galP": "As apps que cada estudante criar na sessão 4 são publicadas no seu próprio GitHub Pages e reunidas numa galeria comum.",
   "galBtn": "Ver a galeria",
   "recH": "Gravações das sessões",
@@ -1057,7 +1061,7 @@ const R = {
    "Declara sempre o uso de IA nos teus trabalhos, com o nível e as ferramentas que usaste.",
    "A IA não escreve os teus trabalhos: pergunta, dá pistas e verifica; o texto e as decisões são teus.",
    "Nenhuma referência entra sem verificação: as apps assinalam as que não encontram.",
-   "Os automatizadores são para tarefas próprias e repetitivas, nunca para fazer por ti um trabalho avaliado."
+   "Os enxames são para resolver problemas reais, nunca para fazer por ti um trabalho avaliado; a decisão final é sempre tua."
   ],
   "footDev": "Desenvolvimento:",
   "footLic": "Licença MIT",
@@ -1094,7 +1098,7 @@ const R = {
    "procedencia": "Registo selado do uso de IA e rascunho da declaração",
    "humanitas": "Estado da arte com citações verificadas para Humanidades, Sociais e Direito",
    "prismia": "Revisão sistemática com dois revisores de IA e um árbitro",
-   "rutinia": "Transforma uma rotina do teu curso numa app testada",
+   "rutinia": "Monta um enxame de agentes para um problema real do teu curso",
    "concilia": "Uma mesa de vozes que discordam delibera a tua decisão e nomeia o ponto cego",
    "panelia": "Testa a tua ideia com uma população sintética antes de perguntar a pessoas reais",
    "swarmloop": "Um enxame de agentes melhora o teu trabalho volta após volta",
@@ -1159,8 +1163,8 @@ const R = {
     "chk": "Cada ensaio é avaliado com os mesmos critérios, para poderes comparar o teu progresso; orienta, mas não dá a nota."
    },
    "rutinia": {
-    "what": "Descreve uma rotina que repetes no teu curso (calcular prazos, conciliar um extrato, converter as tabelas de um ensaio, formatar a bibliografia) e cola algumas linhas de exemplo: a IA propõe regras e casos de teste, que tu revês, e escreve uma app de um só ficheiro.",
-    "chk": "O código testa a app com cada caso antes de ta entregar, e a app final funciona sem IA nem internet. É para tarefas próprias e repetitivas, nunca para fazer um trabalho avaliado."
+    "what": "Propõe um problema real do teu curso ou do teu meio (organizar os estágios de um grupo, melhorar um serviço do campus, preparar um projeto com uma associação) e desenha o enxame que o resolve: que agentes são precisos, que papel tem cada um (propor, criticar, verificar, decidir) e como passam o trabalho entre si. Testas com casos difíceis e publicas como app de um só ficheiro.",
+    "chk": "Há sempre um agente que procura falhas e o código verifica cada número e cada citação que o enxame dá por boa; a decisão final é tua. É para resolver problemas reais, nunca para fazer um trabalho avaliado."
    }
   },
   "dates": [
@@ -1172,7 +1176,7 @@ const R = {
  }
 };
 /* Sin textos aparte: todo está en R. */
-const NEW = {"es": {"short": {}, "apps": {}, "api4": "Las apps guardan tu progreso en tu navegador: repaso espaciado, dominio por concepto y registro de autoría.", "eth4": "Los automatizadores son para tareas propias y repetitivas, nunca para hacer por ti una entrega evaluable."}, "en": {"short": {}, "apps": {}, "api4": "The apps keep your progress in your browser: spaced review, mastery per concept and authorship log.", "eth4": "Automators are for your own repetitive tasks, never for doing a graded assignment for you."}, "pt": {"short": {}, "apps": {}, "api4": "As apps guardam o teu progresso no navegador: revisão espaçada, domínio por conceito e registo de autoria.", "eth4": "Os automatizadores são para tarefas próprias e repetitivas, nunca para fazer por ti um trabalho avaliado."}};
+const NEW = {"es": {"short": {}, "apps": {}, "api4": "Las apps guardan tu progreso en tu navegador: repaso espaciado, dominio por concepto y registro de autoría.", "eth4": "Los enjambres son para resolver problemas reales, nunca para hacer por ti una entrega evaluable; la decisión final siempre es tuya."}, "en": {"short": {}, "apps": {}, "api4": "The apps keep your progress in your browser: spaced review, mastery per concept and authorship log.", "eth4": "Swarms are for solving real problems, never for doing a graded assignment for you; the final decision is always yours."}, "pt": {"short": {}, "apps": {}, "api4": "As apps guardam o teu progresso no navegador: revisão espaçada, domínio por conceito e registo de autoria.", "eth4": "Os enxames são para resolver problemas reais, nunca para fazer por ti um trabalho avaliado; a decisão final é sempre tua."}};
 const T = {};
 LANGS.forEach(l => {
   const r = R[l], n = NEW[l];
